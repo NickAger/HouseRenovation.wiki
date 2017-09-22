@@ -3,7 +3,7 @@
 * Pressurised hot-water and new boiler
 
 ## Priority 2
-* Bathroom
+* [Bathroom](Bathroom)
 
 ## Priority 3
 * Upstairs rooms
