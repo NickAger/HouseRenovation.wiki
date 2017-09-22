@@ -6,7 +6,7 @@
 * [Bathroom](Bathroom)
 
 ## Priority 3
-* [Upstairs rooms](Upstairs Rooms)
+* [Upstairs rooms](Upstairs-Rooms)
 
 ## Priority 4
 * Downstairs
