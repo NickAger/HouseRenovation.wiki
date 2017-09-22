@@ -9,5 +9,6 @@
 - [ ] Remove Artex in spare room
 - [ ] Remove the Artex in stair well
 - [ ] New plasterboard ceiling
-- [ ] plastering
+- [ ] Plastering
+- [ ] Work out best method for filling spacing between floor boards
 
