@@ -1,1 +1,12 @@
-Welcome to the HouseRenovation wiki!
+## Priority 1
+* Annex
+* Pressurised hot-water and new boiler
+
+## Priority 2
+* Bathroom
+
+## Priority 3
+* Upstairs rooms
+
+## Priority 4
+* Downstairs
