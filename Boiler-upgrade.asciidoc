@@ -1,5 +1,7 @@
 ## Do we have enough to supply two boilers; one for the house, one for the annex
+
 * https://www.ukplumbersforums.co.uk/threads/two-flats-two-boilers-one-meter.34757/
+
 > On the meter capability, the total heat input of the appliances permitted on the meter is subject to diversity factors - there's this in BS6400-1:2006. Annex A, Section A.1
 >
 >"A diversity factor is given to each type of appliance according to the normal degree of intermittent use. Where there is only one or two appliances (e.g. a combi and a cooker) the diversity factor shall have a value of one. Where there are more than two appliances the diversity factors listed in table A.1 shall be used.
