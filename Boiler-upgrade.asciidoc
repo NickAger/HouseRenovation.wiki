@@ -1,3 +1,12 @@
+## Decision, decisions
+
+Questions to answer for heating/hot water:
+1. Finalise decision on combi boiler for the Annex or system boiler with multi zone
+2. If system boiler - pinpoint exact location for the water cylinder and boiler
+3. Decide on thermostatic controls Hive or other. Call Hive to confirm compatibility with Worcester boiler Classic 30i
+4. Decide on exact start date for the project and consider finance options
+
+
 ## Do we have enough to supply two boilers; one for the house, one for the annex
 
 * https://www.ukplumbersforums.co.uk/threads/two-flats-two-boilers-one-meter.34757/
