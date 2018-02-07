@@ -1,6 +1,6 @@
 ## Priority 1
 * [Annex](Annex)
-* Pressurised hot-water and new boiler
+* [Pressurised hot-water and new boiler](Boiler Upgrade)
 
 ## Priority 2
 * [Bathroom](Bathroom)
